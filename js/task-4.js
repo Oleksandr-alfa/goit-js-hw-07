@@ -10,8 +10,8 @@ function hendleFormSubmit(event) {
         return;
     }
     const data = {
-        Email: email,
-        Password: password
+        email: email,
+        password: password
     };
   
     
